@@ -1,0 +1,9 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Raw data: download steps are in the README
+data/raw/
